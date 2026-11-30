@@ -1,11 +1,11 @@
 {
   "owner": "gkrishna4346",
-  "generated_at": "2026-11-30T13:30:19+00:00",
+  "generated_at": "2026-11-30T13:32:55+00:00",
   "stale_days": 180,
   "counts": {
     "needs-improvement": 7,
-    "in-progress": 4,
-    "untagged": 1,
+    "in-progress": 5,
+    "untagged": 0,
     "completed": 55,
     "total": 67
   },
@@ -46,10 +46,10 @@
       "untagged": 0,
       "completed": 1
     },
-    "Uncategorized": {
+    "Testing": {
       "needs-improvement": 0,
-      "in-progress": 0,
-      "untagged": 1,
+      "in-progress": 1,
+      "untagged": 0,
       "completed": 0
     },
     "AIML Academic": {
@@ -346,7 +346,7 @@
       "is_fork": false,
       "live_url": "https://gkrishna4346.github.io/repo-tracker/",
       "created_at": "2026-10-23T16:22:41Z",
-      "pushed_at": "2026-11-30T08:55:39Z",
+      "pushed_at": "2026-11-30T13:30:20Z",
       "days_since_push": 0,
       "has_readme": true,
       "license": "MIT",
@@ -358,15 +358,15 @@
       "name": "test",
       "url": "https://github.com/gkrishna4346/test",
       "description": "",
-      "status": "untagged",
-      "category": "Uncategorized",
+      "status": "in-progress",
+      "category": "Testing",
       "topics": [],
       "language": "\u2014",
       "stars": 0,
       "forks": 0,
       "open_issues": 0,
       "is_fork": false,
-      "live_url": "",
+      "live_url": "https://github.com/gkrishna4346/test",
       "created_at": "2026-11-30T13:28:45Z",
       "pushed_at": "2026-11-30T13:28:47Z",
       "days_since_push": 0,
