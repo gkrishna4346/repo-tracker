@@ -23,7 +23,7 @@ The tracker also adds automatic **health warnings**: no README, no description, 
 ## Current status
 
 <!-- TRACKER:START -->
-_Last updated: 2026-12-05 08:19 UTC · 66 repos · ✅ 55 · 🚧 4 · 🛠️ 7 · ❔ 0_
+_Last updated: 2026-12-06 06:02 UTC · 67 repos · ✅ 56 · 🚧 4 · 🛠️ 7 · ❔ 0_
 
 | Repository | Category | Status | Live | Last push | Health |
 |---|---|---|---|---|---|
@@ -37,7 +37,7 @@ _Last updated: 2026-12-05 08:19 UTC · 66 repos · ✅ 55 · 🚧 4 · 🛠️ 7
 | [autoEDA-studio](https://github.com/gkrishna4346/autoEDA-studio) | AIML Signature | 🚧 In progress | [Open ↗](https://autoeda-studio.streamlit.app/) | 2026-07-12 | No description, No license |
 | [kanplan](https://github.com/gkrishna4346/kanplan) | Work Tools | 🚧 In progress | [Open ↗](https://kanplan.onrender.com/) | 2026-08-08 | No README, No description, No license |
 | [qubism](https://github.com/gkrishna4346/qubism) | AIML Hobby | 🚧 In progress | [Open ↗](https://gkrishna4346.github.io/qubism/) | 2026-10-22 | No README, No description, No license |
-| [repo-tracker](https://github.com/gkrishna4346/repo-tracker) | Dev Tools | 🚧 In progress | [Open ↗](https://gkrishna4346.github.io/repo-tracker/) | 2026-12-04 | No description |
+| [repo-tracker](https://github.com/gkrishna4346/repo-tracker) | Dev Tools | 🚧 In progress | [Open ↗](https://gkrishna4346.github.io/repo-tracker/) | 2026-12-05 | No description |
 | [Airlines-QA-Bot](https://github.com/gkrishna4346/Airlines-QA-Bot) | AIML Academic | ✅ Completed | [Open ↗](https://gk-airlines-hr-policy-bot.streamlit.app/) | 2026-07-09 | No description, No license |
 | [articulate](https://github.com/gkrishna4346/articulate) | AI Language | ✅ Completed | [Open ↗](https://gkrishna4346.github.io/articulate/) | 2026-10-18 | No README, No description, No license |
 | [battery-clinic-ai](https://github.com/gkrishna4346/battery-clinic-ai) | AIML Signature | ✅ Completed | [Open ↗](https://battery-clinic-ai.streamlit.app/) | 2026-10-18 | No description, No license |
@@ -48,6 +48,7 @@ _Last updated: 2026-12-05 08:19 UTC · 66 repos · ✅ 55 · 🚧 4 · 🛠️ 7
 | [est_comp_gk](https://github.com/gkrishna4346/est_comp_gk) | Work Tools | ✅ Completed | [Open ↗](https://gkrishna4346.github.io/est_comp_gk/) | 2026-08-08 | No README, No description, No license |
 | [Est_Rev_GK](https://github.com/gkrishna4346/Est_Rev_GK) | Work Tools | ✅ Completed | [Open ↗](https://gkrishna4346.github.io/Est_Rev_GK/) | 2026-08-08 | No README, No description, No license |
 | [estimates-comparison_SY](https://github.com/gkrishna4346/estimates-comparison_SY) | Work Tools | ✅ Completed | [Open ↗](https://gkrishna4346.github.io/estimates-comparison_SY/) | 2026-07-31 | No README, No description, No license |
+| [focustrack-lite](https://github.com/gkrishna4346/focustrack-lite)<br><sub>Tool to track study time</sub> | Web App | ✅ Completed | [Open ↗](https://script.google.com/macros/s/AKfycbxH2wDt4HjmNxHHOYi0etwLkGcLULCjsoSzWVhH9SePDiRThqVx26FByCEnSa7bChbl/exec) | 2026-12-06 | No license |
 | [gk-eportfolio](https://github.com/gkrishna4346/gk-eportfolio) | Portfolio | ✅ Completed | [Open ↗](https://gkrishna4346.github.io/gk-master-repo/) | 2026-07-30 | No description, No license |
 | [gk-master-repo](https://github.com/gkrishna4346/gk-master-repo) | Portfolio | ✅ Completed | [Open ↗](https://gkrishna4346.github.io/gk-master-repo/) | 2026-08-20 | No README, No description, No license |
 | [gkepf_maara](https://github.com/gkrishna4346/gkepf_maara) | Portfolio | ✅ Completed | [Open ↗](https://gkrishna4346.github.io/gkepf_maara/) | 2026-09-06 | No description, No license |
