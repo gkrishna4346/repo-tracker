@@ -1,6 +1,6 @@
 {
   "owner": "gkrishna4346",
-  "generated_at": "2026-12-06T06:02:51+00:00",
+  "generated_at": "2026-12-06T08:03:38+00:00",
   "stale_days": 180,
   "counts": {
     "needs-improvement": 7,
@@ -346,7 +346,7 @@
       "is_fork": false,
       "live_url": "https://gkrishna4346.github.io/repo-tracker/",
       "created_at": "2026-10-23T16:22:41Z",
-      "pushed_at": "2026-12-05T08:19:46Z",
+      "pushed_at": "2026-12-06T06:02:52Z",
       "days_since_push": 0,
       "has_readme": true,
       "license": "MIT",
@@ -485,7 +485,7 @@
       "live_url": "https://chitti-ecoach.onrender.com/",
       "created_at": "2026-07-16T05:33:05Z",
       "pushed_at": "2026-07-16T07:15:51Z",
-      "days_since_push": 142,
+      "days_since_push": 143,
       "has_readme": true,
       "license": "",
       "warnings": [
@@ -508,7 +508,7 @@
       "live_url": "https://gkrishna4346.github.io/common-confusions/",
       "created_at": "2026-10-28T06:58:06Z",
       "pushed_at": "2026-10-28T06:59:03Z",
-      "days_since_push": 38,
+      "days_since_push": 39,
       "has_readme": false,
       "license": "",
       "warnings": [
@@ -673,7 +673,7 @@
       "live_url": "https://gkrishna4346.github.io/gkepf_maara/",
       "created_at": "2026-09-06T04:54:53Z",
       "pushed_at": "2026-09-06T06:53:33Z",
-      "days_since_push": 90,
+      "days_since_push": 91,
       "has_readme": true,
       "license": "",
       "warnings": [
@@ -1480,7 +1480,7 @@
       "live_url": "https://gkrishna4346.github.io/visualized-git-commands/",
       "created_at": "2026-09-27T09:10:19Z",
       "pushed_at": "2026-10-28T06:49:12Z",
-      "days_since_push": 38,
+      "days_since_push": 39,
       "has_readme": false,
       "license": "",
       "warnings": [
@@ -1600,7 +1600,7 @@
       "live_url": "https://gkrishna4346.github.io/visualized-shell-commands/",
       "created_at": "2026-10-01T06:07:40Z",
       "pushed_at": "2026-10-01T06:08:03Z",
-      "days_since_push": 65,
+      "days_since_push": 66,
       "has_readme": false,
       "license": "",
       "warnings": [
@@ -1624,7 +1624,7 @@
       "live_url": "https://gkrishna4346.github.io/visualized-sql-queries/",
       "created_at": "2026-09-27T11:34:07Z",
       "pushed_at": "2026-10-28T06:48:28Z",
-      "days_since_push": 38,
+      "days_since_push": 39,
       "has_readme": false,
       "license": "",
       "warnings": [
