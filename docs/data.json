@@ -1,6 +1,6 @@
 {
   "owner": "gkrishna4346",
-  "generated_at": "2026-12-15T19:48:39+00:00",
+  "generated_at": "2026-12-16T11:54:34+00:00",
   "stale_days": 180,
   "counts": {
     "needs-improvement": 7,
@@ -141,7 +141,7 @@
       "live_url": "https://gkrishna4346.github.io/bg-master/",
       "created_at": "2026-11-26T09:07:30Z",
       "pushed_at": "2026-11-26T10:22:34Z",
-      "days_since_push": 19,
+      "days_since_push": 20,
       "has_readme": true,
       "license": "",
       "warnings": [
@@ -164,7 +164,7 @@
       "live_url": "https://gkrishna4346.github.io/bibiliogram/",
       "created_at": "2026-10-01T06:41:51Z",
       "pushed_at": "2026-10-28T08:50:23Z",
-      "days_since_push": 48,
+      "days_since_push": 49,
       "has_readme": false,
       "license": "MIT",
       "warnings": [
@@ -305,7 +305,7 @@
       "live_url": "https://kanplan.onrender.com/",
       "created_at": "2026-08-01T04:38:30Z",
       "pushed_at": "2026-08-08T02:52:04Z",
-      "days_since_push": 129,
+      "days_since_push": 130,
       "has_readme": false,
       "license": "",
       "warnings": [
@@ -352,8 +352,8 @@
       "is_fork": false,
       "live_url": "https://gkrishna4346.github.io/repo-tracker/",
       "created_at": "2026-10-23T16:22:41Z",
-      "pushed_at": "2026-12-14T14:49:34Z",
-      "days_since_push": 1,
+      "pushed_at": "2026-12-15T19:48:40Z",
+      "days_since_push": 0,
       "has_readme": true,
       "license": "MIT",
       "warnings": [
@@ -375,7 +375,7 @@
       "live_url": "https://github.com/gkrishna4346/test1",
       "created_at": "2026-12-08T07:06:59Z",
       "pushed_at": "2026-12-08T07:07:01Z",
-      "days_since_push": 7,
+      "days_since_push": 8,
       "has_readme": false,
       "license": "",
       "warnings": [
@@ -399,7 +399,7 @@
       "live_url": "https://gk-airlines-hr-policy-bot.streamlit.app/",
       "created_at": "2026-07-09T06:36:31Z",
       "pushed_at": "2026-07-09T11:34:39Z",
-      "days_since_push": 159,
+      "days_since_push": 160,
       "has_readme": true,
       "license": "",
       "warnings": [
@@ -422,7 +422,7 @@
       "live_url": "https://gkrishna4346.github.io/articulate/",
       "created_at": "2026-10-18T10:45:29Z",
       "pushed_at": "2026-10-18T10:45:55Z",
-      "days_since_push": 58,
+      "days_since_push": 59,
       "has_readme": false,
       "license": "",
       "warnings": [
@@ -469,7 +469,7 @@
       "live_url": "https://gkrishna4346.github.io/blackjack/",
       "created_at": "2026-07-31T05:46:55Z",
       "pushed_at": "2026-07-31T05:47:27Z",
-      "days_since_push": 137,
+      "days_since_push": 138,
       "has_readme": false,
       "license": "",
       "warnings": [
@@ -493,11 +493,12 @@
       "live_url": "https://buython.streamlit.app/",
       "created_at": "2026-06-15T08:37:06Z",
       "pushed_at": "2026-06-18T03:31:06Z",
-      "days_since_push": 180,
+      "days_since_push": 181,
       "has_readme": true,
       "license": "",
       "warnings": [
-        "No license"
+        "No license",
+        "No commits in 181 days"
       ]
     },
     {
@@ -515,7 +516,7 @@
       "live_url": "https://chitti-ecoach.onrender.com/",
       "created_at": "2026-07-16T05:33:05Z",
       "pushed_at": "2026-07-16T07:15:51Z",
-      "days_since_push": 152,
+      "days_since_push": 153,
       "has_readme": true,
       "license": "",
       "warnings": [
@@ -538,7 +539,7 @@
       "live_url": "https://gkrishna4346.github.io/common-confusions/",
       "created_at": "2026-10-28T06:58:06Z",
       "pushed_at": "2026-10-28T06:59:03Z",
-      "days_since_push": 48,
+      "days_since_push": 49,
       "has_readme": false,
       "license": "",
       "warnings": [
@@ -562,7 +563,7 @@
       "live_url": "https://gkrishna4346.github.io/est_comp_gk/",
       "created_at": "2026-08-08T05:51:18Z",
       "pushed_at": "2026-08-08T05:54:24Z",
-      "days_since_push": 129,
+      "days_since_push": 130,
       "has_readme": false,
       "license": "",
       "warnings": [
@@ -586,7 +587,7 @@
       "live_url": "https://gkrishna4346.github.io/Est_Rev_GK/",
       "created_at": "2026-08-08T05:59:32Z",
       "pushed_at": "2026-08-08T05:59:43Z",
-      "days_since_push": 129,
+      "days_since_push": 130,
       "has_readme": false,
       "license": "",
       "warnings": [
@@ -610,7 +611,7 @@
       "live_url": "https://gkrishna4346.github.io/estimates-comparison_SY/",
       "created_at": "2026-07-31T05:50:50Z",
       "pushed_at": "2026-07-31T05:51:03Z",
-      "days_since_push": 137,
+      "days_since_push": 138,
       "has_readme": false,
       "license": "",
       "warnings": [
@@ -634,7 +635,7 @@
       "live_url": "https://script.google.com/macros/s/AKfycbxH2wDt4HjmNxHHOYi0etwLkGcLULCjsoSzWVhH9SePDiRThqVx26FByCEnSa7bChbl/exec",
       "created_at": "2026-12-06T05:56:22Z",
       "pushed_at": "2026-12-06T05:57:18Z",
-      "days_since_push": 9,
+      "days_since_push": 10,
       "has_readme": true,
       "license": "",
       "warnings": [
@@ -656,7 +657,7 @@
       "live_url": "https://gkrishna4346.github.io/gk-master-repo/",
       "created_at": "2026-07-11T04:44:06Z",
       "pushed_at": "2026-07-30T08:32:46Z",
-      "days_since_push": 138,
+      "days_since_push": 139,
       "has_readme": true,
       "license": "",
       "warnings": [
@@ -703,7 +704,7 @@
       "live_url": "https://gkrishna4346.github.io/gkepf_maara/",
       "created_at": "2026-09-06T04:54:53Z",
       "pushed_at": "2026-09-06T06:53:33Z",
-      "days_since_push": 100,
+      "days_since_push": 101,
       "has_readme": true,
       "license": "",
       "warnings": [
@@ -726,7 +727,7 @@
       "live_url": "https://gkrishna4346.github.io/inventory-dashboard/",
       "created_at": "2026-09-24T09:00:23Z",
       "pushed_at": "2026-09-24T09:04:42Z",
-      "days_since_push": 82,
+      "days_since_push": 83,
       "has_readme": false,
       "license": "",
       "warnings": [
@@ -750,13 +751,14 @@
       "live_url": "https://kural-quest.streamlit.app/",
       "created_at": "2026-06-17T11:02:16Z",
       "pushed_at": "2026-06-18T05:48:16Z",
-      "days_since_push": 180,
+      "days_since_push": 181,
       "has_readme": false,
       "license": "",
       "warnings": [
         "No README",
         "No description",
-        "No license"
+        "No license",
+        "No commits in 181 days"
       ]
     },
     {
@@ -846,7 +848,7 @@
       "live_url": "https://gkrishna4346.github.io/mindmap-aiml-journey/",
       "created_at": "2026-06-22T17:06:10Z",
       "pushed_at": "2026-07-31T11:20:35Z",
-      "days_since_push": 137,
+      "days_since_push": 138,
       "has_readme": true,
       "license": "",
       "warnings": [
@@ -892,7 +894,7 @@
       "live_url": "https://gkrishna4346.github.io/P10_Tourism-Package-Prediction/",
       "created_at": "2026-06-19T11:15:22Z",
       "pushed_at": "2026-06-19T11:16:29Z",
-      "days_since_push": 179,
+      "days_since_push": 180,
       "has_readme": true,
       "license": "",
       "warnings": [
@@ -915,7 +917,7 @@
       "live_url": "https://gkrishna4346.github.io/P11_News-Findr/",
       "created_at": "2026-06-19T11:17:41Z",
       "pushed_at": "2026-06-19T11:17:56Z",
-      "days_since_push": 179,
+      "days_since_push": 180,
       "has_readme": false,
       "license": "",
       "warnings": [
@@ -939,7 +941,7 @@
       "live_url": "https://gkrishna4346.github.io/P1_Food-Hub/",
       "created_at": "2026-06-19T10:27:30Z",
       "pushed_at": "2026-06-19T10:32:56Z",
-      "days_since_push": 179,
+      "days_since_push": 180,
       "has_readme": false,
       "license": "",
       "warnings": [
@@ -963,7 +965,7 @@
       "live_url": "https://gkrishna4346.github.io/P2_Personal-Loan-Campaign/",
       "created_at": "2026-06-19T10:34:34Z",
       "pushed_at": "2026-06-19T10:35:02Z",
-      "days_since_push": 179,
+      "days_since_push": 180,
       "has_readme": false,
       "license": "",
       "warnings": [
@@ -987,7 +989,7 @@
       "live_url": "https://gkrishna4346.github.io/P3_Easy-Visa/",
       "created_at": "2026-06-19T10:37:33Z",
       "pushed_at": "2026-06-19T10:37:51Z",
-      "days_since_push": 179,
+      "days_since_push": 180,
       "has_readme": false,
       "license": "",
       "warnings": [
@@ -1011,7 +1013,7 @@
       "live_url": "https://gkrishna4346.github.io/P4_Bank-Churn-Predict/",
       "created_at": "2026-06-19T10:38:58Z",
       "pushed_at": "2026-06-19T10:39:13Z",
-      "days_since_push": 179,
+      "days_since_push": 180,
       "has_readme": false,
       "license": "",
       "warnings": [
@@ -1035,7 +1037,7 @@
       "live_url": "https://gkrishna4346.github.io/P5_Medical-Assistant/",
       "created_at": "2026-06-19T10:41:12Z",
       "pushed_at": "2026-06-19T10:41:44Z",
-      "days_since_push": 179,
+      "days_since_push": 180,
       "has_readme": false,
       "license": "",
       "warnings": [
@@ -1059,7 +1061,7 @@
       "live_url": "https://gkrishna4346.github.io/P6_Helmnet/",
       "created_at": "2026-06-19T10:44:11Z",
       "pushed_at": "2026-06-19T11:03:04Z",
-      "days_since_push": 179,
+      "days_since_push": 180,
       "has_readme": false,
       "license": "",
       "warnings": [
@@ -1083,7 +1085,7 @@
       "live_url": "https://gkrishna4346.github.io/P7_SuperKart/",
       "created_at": "2026-06-19T11:04:05Z",
       "pushed_at": "2026-06-19T11:04:57Z",
-      "days_since_push": 179,
+      "days_since_push": 180,
       "has_readme": false,
       "license": "",
       "warnings": [
@@ -1107,7 +1109,7 @@
       "live_url": "https://gkrishna4346.github.io/P8_New-Wheels/",
       "created_at": "2026-06-19T11:06:16Z",
       "pushed_at": "2026-06-19T11:08:43Z",
-      "days_since_push": 179,
+      "days_since_push": 180,
       "has_readme": false,
       "license": "",
       "warnings": [
@@ -1131,7 +1133,7 @@
       "live_url": "https://gkrishna4346.github.io/P9_News-Express/",
       "created_at": "2026-06-19T11:09:54Z",
       "pushed_at": "2026-06-19T11:10:15Z",
-      "days_since_push": 179,
+      "days_since_push": 180,
       "has_readme": false,
       "license": "",
       "warnings": [
@@ -1155,7 +1157,7 @@
       "live_url": "https://paper-mind-js.onrender.com/",
       "created_at": "2026-10-26T08:50:24Z",
       "pushed_at": "2026-10-26T10:07:47Z",
-      "days_since_push": 50,
+      "days_since_push": 51,
       "has_readme": true,
       "license": "",
       "warnings": [
@@ -1178,7 +1180,7 @@
       "live_url": "https://gkrishna4346.github.io/pending-hours/",
       "created_at": "2026-07-16T08:11:11Z",
       "pushed_at": "2026-07-31T05:31:20Z",
-      "days_since_push": 137,
+      "days_since_push": 138,
       "has_readme": false,
       "license": "",
       "warnings": [
@@ -1202,7 +1204,7 @@
       "live_url": "https://pmai-4pz0.onrender.com/",
       "created_at": "2026-10-27T11:22:50Z",
       "pushed_at": "2026-10-27T11:48:08Z",
-      "days_since_push": 49,
+      "days_since_push": 50,
       "has_readme": true,
       "license": "",
       "warnings": [
@@ -1249,7 +1251,7 @@
       "live_url": "https://gkrishna4346.github.io/predictive-maintenance-capstone/",
       "created_at": "2026-06-07T08:36:27Z",
       "pushed_at": "2026-10-03T23:26:33Z",
-      "days_since_push": 72,
+      "days_since_push": 73,
       "has_readme": true,
       "license": "",
       "warnings": [
@@ -1271,7 +1273,7 @@
       "live_url": "https://gkrishna4346.github.io/ps/",
       "created_at": "2026-09-20T11:21:45Z",
       "pushed_at": "2026-10-18T09:25:26Z",
-      "days_since_push": 58,
+      "days_since_push": 59,
       "has_readme": false,
       "license": "",
       "warnings": [
@@ -1295,7 +1297,7 @@
       "live_url": "https://pulse-know-your-speed.streamlit.app/",
       "created_at": "2026-07-19T17:45:59Z",
       "pushed_at": "2026-07-21T04:44:30Z",
-      "days_since_push": 147,
+      "days_since_push": 148,
       "has_readme": true,
       "license": "",
       "warnings": [
@@ -1318,7 +1320,7 @@
       "live_url": "https://gkrishna4346.github.io/PvA/",
       "created_at": "2026-08-08T05:56:38Z",
       "pushed_at": "2026-10-18T09:26:17Z",
-      "days_since_push": 58,
+      "days_since_push": 59,
       "has_readme": false,
       "license": "",
       "warnings": [
@@ -1342,7 +1344,7 @@
       "live_url": "https://gkrishna4346.github.io/pvt/",
       "created_at": "2026-07-27T09:05:55Z",
       "pushed_at": "2026-07-27T10:24:54Z",
-      "days_since_push": 141,
+      "days_since_push": 142,
       "has_readme": false,
       "license": "",
       "warnings": [
@@ -1390,7 +1392,7 @@
       "live_url": "https://gkrishna4346.github.io/rock-paper-scissor/",
       "created_at": "2026-07-21T11:05:15Z",
       "pushed_at": "2026-07-21T11:05:47Z",
-      "days_since_push": 147,
+      "days_since_push": 148,
       "has_readme": false,
       "license": "",
       "warnings": [
@@ -1486,7 +1488,7 @@
       "live_url": "https://gkrishna4346.github.io/visualized-excel-functions/",
       "created_at": "2026-09-28T23:49:26Z",
       "pushed_at": "2026-09-28T23:49:49Z",
-      "days_since_push": 77,
+      "days_since_push": 78,
       "has_readme": false,
       "license": "",
       "warnings": [
@@ -1510,7 +1512,7 @@
       "live_url": "https://gkrishna4346.github.io/visualized-git-commands/",
       "created_at": "2026-09-27T09:10:19Z",
       "pushed_at": "2026-10-28T06:49:12Z",
-      "days_since_push": 48,
+      "days_since_push": 49,
       "has_readme": false,
       "license": "",
       "warnings": [
@@ -1630,7 +1632,7 @@
       "live_url": "https://gkrishna4346.github.io/visualized-shell-commands/",
       "created_at": "2026-10-01T06:07:40Z",
       "pushed_at": "2026-10-01T06:08:03Z",
-      "days_since_push": 75,
+      "days_since_push": 76,
       "has_readme": false,
       "license": "",
       "warnings": [
@@ -1654,7 +1656,7 @@
       "live_url": "https://gkrishna4346.github.io/visualized-sql-queries/",
       "created_at": "2026-09-27T11:34:07Z",
       "pushed_at": "2026-10-28T06:48:28Z",
-      "days_since_push": 48,
+      "days_since_push": 49,
       "has_readme": false,
       "license": "",
       "warnings": [
