@@ -23,13 +23,14 @@ The tracker also adds automatic **health warnings**: no README, no description, 
 ## Current status
 
 <!-- TRACKER:START -->
-_Last updated: 2026-12-28 14:20 UTC · 69 repos · ✅ 56 · 🚧 5 · 🛠️ 7 · ❔ 1_
+_Last updated: 2026-12-28 14:24 UTC · 69 repos · ✅ 56 · 🚧 5 · 🛠️ 8 · ❔ 0_
 
 | Repository | Category | Status | Live | Last push | Health |
 |---|---|---|---|---|---|
 | [atlas](https://github.com/gkrishna4346/atlas) | AIML Signature | 🛠️ Needs improvement | [Open ↗](https://gkrishna4346.github.io/atlas/) | 2026-10-22 | No README, No description, No license |
 | [bg-master](https://github.com/gkrishna4346/bg-master) | Artistic | 🛠️ Needs improvement | [Open ↗](https://gkrishna4346.github.io/bg-master/) | 2026-11-26 | No description, No license |
 | [bibiliogram](https://github.com/gkrishna4346/bibiliogram) | AIML Signature | 🛠️ Needs improvement | [Open ↗](https://gkrishna4346.github.io/bibiliogram/) | 2026-10-28 | No README, No description |
+| [bubbles](https://github.com/gkrishna4346/bubbles) | Games | 🛠️ Needs improvement | [Open ↗](https://gkrishna4346.github.io/bubbles/) | 2026-12-28 | No README, No description, No license |
 | [drawimg](https://github.com/gkrishna4346/drawimg) | Artistic | 🛠️ Needs improvement | [Open ↗](https://drawimg.streamlit.app/) | 2026-11-10 | No README, No description, No license |
 | [gkepf](https://github.com/gkrishna4346/gkepf) | Portfolio | 🛠️ Needs improvement | [Open ↗](https://gkrishna4346.github.io/gkepf/) | 2026-10-07 | No description, No license |
 | [iceberg](https://github.com/gkrishna4346/iceberg) | AIML Signature | 🛠️ Needs improvement | [Open ↗](https://gkrishna4346.github.io/iceberg/) | 2026-10-18 | No README, No description, No license |
@@ -39,7 +40,6 @@ _Last updated: 2026-12-28 14:20 UTC · 69 repos · ✅ 56 · 🚧 5 · 🛠️ 7
 | [qubism](https://github.com/gkrishna4346/qubism) | AIML Hobby | 🚧 In progress | [Open ↗](https://gkrishna4346.github.io/qubism/) | 2026-10-22 | No README, No description, No license |
 | [repo-tracker](https://github.com/gkrishna4346/repo-tracker) | Dev Tools | 🚧 In progress | [Open ↗](https://gkrishna4346.github.io/repo-tracker/) | 2026-12-28 | No description |
 | [test1](https://github.com/gkrishna4346/test1) | Testing | 🚧 In progress | [Open ↗](https://github.com/gkrishna4346/test1) | 2026-12-08 | No README, No description, No license |
-| [bubbles](https://github.com/gkrishna4346/bubbles) | Uncategorized | ❔ Not tagged | [Open ↗](https://gkrishna4346.github.io/bubbles/) | 2026-12-28 | No README, No description, No license |
 | [Airlines-QA-Bot](https://github.com/gkrishna4346/Airlines-QA-Bot) | AIML Academic | ✅ Completed | [Open ↗](https://gk-airlines-hr-policy-bot.streamlit.app/) | 2026-07-09 | No description, No license |
 | [articulate](https://github.com/gkrishna4346/articulate) | AI Language | ✅ Completed | [Open ↗](https://gkrishna4346.github.io/articulate/) | 2026-10-18 | No README, No description, No license |
 | [battery-clinic-ai](https://github.com/gkrishna4346/battery-clinic-ai) | AIML Signature | ✅ Completed | [Open ↗](https://battery-clinic-ai.streamlit.app/) | 2026-10-18 | No description, No license |
